@@ -1,0 +1,189 @@
+<!DOCTYPE html<!DOCTYPE html>
+<html>
+<head>
+  <title>For Nina Rahmawati ❤️</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      background: linear-gradient(to bottom, #ffe6e6, #fff);
+      text-align: center;
+      margin: 0;
+    }
+
+    h1 {
+      background: pink;
+      padding: 20px;
+      margin: 0;
+    }
+
+    .section {
+      padding: 20px;
+    }
+
+    .timeline {
+      width: 85%;
+      margin: auto;
+    }
+
+    .event {
+      background: white;
+      margin: 20px 0;
+      padding: 15px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(255, 105, 180, 0.3);
+    }
+
+    img {
+      width: 200px;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    button {
+      padding: 15px;
+      font-size: 18px;
+      border-radius: 10px;
+      background: red;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    #output {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #d6336c;
+    }
+
+    .footer {
+      margin-top: 40px;
+      padding: 20px;
+      font-style: italic;
+    }
+  </style>
+
+</head>
+
+<body>
+
+<h1>Special For U ❤️</h1>
+
+<div class="section">
+  <h2>Hallo hallo cantik...</h2>
+  <p>
+    udah buka pesanku ini ya hahahah oiya sebelum mulai play lagu buat nemenin kamu ni lagu kesukaanku dari dulu<body>
+  
+  <audio controls>
+    <source src="lagu.mp3" type="audio/mpeg">
+  </audio>,
+    maaf ya walau nda sempurna aku nda pinter buat kek gini semoga suka ya hehe...
+    Pertama terimakasih banyak buat nina atas berbagai hall yang kamu kasih buat aku yang nda bisa tak sebutin satu satu buat semuanya lah pokoknya hahaha aku bahagia banget bisa bareng sama kamu. 
+  </p>
+</div>
+
+<html>
+  
+<body>
+  
+  <audio controls>
+    <source src="lagu.mp3" type="audio/mpeg">
+  </audio>
+  
+<div class="section">
+  <h2>sedikit ulas balik cerita kita ya💕</h2>
+
+  <div class="timeline">
+
+    <div class="event">
+      <h3>Masih inget chat ini nda?</h3>
+      <p>
+        ini awal dulu kita chat an karena salah info ya hahaha...
+        dulu yang kamunya baru sakit terus mau ijin ukm drumband terus taunya aku yang biasa ngurusin absen tapi ternyata enda yaa aku cuma gabut dulu nda dapet alat 
+        (7 November 2023)
+      </p>
+      <img src="foto1.jpg">
+    </div>
+
+    <div class="event">
+      <h3>Gift Pertama dari Nina</h3>
+      <p>
+        Nah kalo ini hadiah pertama yang mbo kasi buat aku.
+        Inget-inget coba ini dulu karena apa? ini karena malemnya kamu curhat tentang mantanmu dulu sampe nangis nangis kalo pas curhat ke aku. Sebelum ini pernah tak tanyain kenapa begadang terus? Jawabanmu katanya insomnia eh ternata gara gara kepikiran masalah terus ya? terus baru mau cerita 
+        (25 November 2023)
+      </p>
+      <img src="foto2.jpg">
+    </div>
+
+    <div class="event">
+      <h3>Best Picture</h3>
+      <p>
+        Nah kalo ini pertama kita foto bareng mengabadikan sragam baru,
+        dulu aku ngajak foto kamu tapi aku ngajak mario terus kamu ngajak laili herda buat nemenin biar nda kenal eval dulu jaman tk 1 hahahah (12 Dedember 2023.
+      </p>
+      <img src="foto3.jpg">
+    </div>
+
+    <div class="event">
+      <h3>Sampai saat ini</h3>
+      <p>
+        Mungkin gak semuanya sempurna...
+        tapi buat aku, kamu tetap jadi bagian yang paling berarti dihidupku. buat hari hariku makin berwarna dengan segala sikapmu.
+      </p>
+    </div>
+
+  </div>
+</div>
+
+<div class="section">
+  <h2>Klik ini ya 💖</h2>
+
+  <button onclick="showLove()">Klik Aku</button>
+
+  <p id="output"></p>
+</div>
+
+<div class="section">
+  <h2>Sedikit pesan dariku buatmu</h2>
+  <p>
+    Tetep jadi Nina yang tak kenal yaa...
+    Tetep bahagia selalu jangan sering-sering sedih lagii nanti aku ikutan sedih, jalani hari-hari dengan ceria seperti biasanya yaa.
+  </p>
+</div>
+
+<div class="footer">
+  <p>
+    Terima kasih udah jadi bagian cerita hidupku, udah bisa menutupi sela-sela retakanku❤️
+  </p>
+</div>
+
+<script>
+function showLove() {
+  let messages = [
+    "Much Love For U Nin 💕",
+    "Kamu rumah yang gak pernah aku rencanakan, tapi semua takdir yang menentukan ❤️",
+    "Aku mungkin nda sempurna tapi kamu bisa nerima dan nutupin semua kekurangan itu 🥺",
+    "Kalau suatu hari kita jauh, ingat ya… kamu orang paling bermakna dihidupku",
+    "Terima kasih udah hadir di sela-sela retakan ini🫶🏻"
+  ];
+
+  let random = Math.floor(Math.random() * messages.length);
+  document.getElementById("output").innerHTML = messages[random];
+}
+</script>
+
+</body>
+</html>
+
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  
+</body>
+  
